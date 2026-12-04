@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e423n-auditor-quorum-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e423n-auditor-quorum-2026-11-27/",
+   "decision_id": "fd_9842c14cc0604e72a8cbe356",
+   "ip_flagged": 0,
+   "merkle_root": "48e55db701b9e1c58e68a68b14690906e97cca09ce8b4459c5d0cfd0d2bd258c",
+   "seal_label": "OMEGA-000000588",
+   "seal_number": 588,
+   "sealed_at": "2026-11-27T15:57:41Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e423n_offline.py: exit 0 \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  }
+ }
+}
